@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-08T20:22:06.111268+00:00",
+  "updatedAt": "2026-12-09T06:43:31.230355+00:00",
   "quotes": [
     {
       "symbol": "AAPL",
       "name": "AAPL",
-      "price": 352.9049987792969,
-      "change": 3.44500732421875,
-      "changePercent": 0.00985808793125198,
+      "price": 354.04998779296875,
+      "change": 4.589996337890625,
+      "changePercent": 0.013134540291089847,
       "asOf": "2026-12-08 00:00:00-05:00",
       "source": "yfinance snapshot",
       "delayed": true
